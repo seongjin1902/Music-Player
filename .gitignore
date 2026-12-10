@@ -8,3 +8,13 @@ build/
 *.m4a
 *.wav
 *.flac
+
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+.env
+*.mp3
+*.m4a
+*.wav
+*.flac
